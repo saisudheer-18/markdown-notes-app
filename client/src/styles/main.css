@@ -1,0 +1,142 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f6fa;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 22%;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+/* Main area */
+.main {
+  display: flex;
+  width: 78%;
+}
+
+/* Editor & Preview */
+.editor-section,
+.preview-section {
+  width: 50%;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Editor textarea */
+.editor-textarea {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+/* Preview */
+.preview {
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  min-height: 300px;
+  overflow-y: auto;
+}
+
+/* Notes list */
+.note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.note-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* Active note */
+.note-item.active {
+  background-color: #dfe6e9;
+}
+
+/* Title */
+.note-title {
+  flex: 1;
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 🔥 GLOBAL BUTTON FIX (IMPORTANT) */
+button {
+  padding: 6px 10px;
+  font-size: 13px;
+  border: none;
+  border-radius: 4px;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+}
+
+/* 🔥 ONLY apply full width to sidebar button */
+.sidebar > button {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Save button */
+.editor-section button {
+  margin-top: 10px;
+}
+
+/* 🔥 DELETE BUTTON FIX (MOST IMPORTANT) */
+.delete-btn {
+  background-color: #e74c3c;
+  padding: 4px 8px;
+  font-size: 12px;
+  width: auto;         /* ✅ FIX */
+  margin-top: 0;       /* ✅ FIX */
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Scrollbars */
+.sidebar::-webkit-scrollbar,
+.preview::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb,
+.preview::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
